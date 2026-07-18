@@ -13,17 +13,13 @@ Building scalable backend systems, cloud-native applications, and AI-powered sol
 </p>
 
 <p align="center">
-
-<a href="https://c-kumarasinghe.github.io/">
-<img src="https://img.shields.io/badge/🌐%20Portfolio-c--kumarasinghe.github.io-black?style=flat-square">
-</a>
-
-&nbsp;
-
-<a href="https://www.linkedin.com/in/chathurangak/">
-<img src="https://img.shields.io/badge/💼%20LinkedIn-Chathuranga%20Kumarasinghe-black?style=flat-square">
-</a>
-
+  <a href="https://c-kumarasinghe.github.io/">
+    🌐 Visit My Portfolio
+  </a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/chathurangak/">
+    💼 Connect on LinkedIn
+  </a>
 </p>
 
 ---
