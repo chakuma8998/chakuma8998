@@ -24,27 +24,26 @@ Building scalable backend systems, cloud-native applications, and AI-powered sol
 
 ---
 
-## 💫 About Me
+# 💫 About Me
 
 I am a **Senior Software Engineer / Technical Lead** with **11+ years of experience** building scalable software solutions, enterprise applications, and distributed systems.
 
 I specialize in:
 
-- 🏗️ Backend Architecture & System Design
-- ⚡ High Performance API Development
-- 🔄 Microservices & Distributed Systems
-- ☁️ Cloud-Native Application Development
-- 🤖 AI-Powered Application Integration
-- 👨‍💻 Technical Leadership & Engineering Mentoring
+🏗️ Backend Architecture & System Design  
+⚡ High Performance API Development  
+🔄 Microservices & Distributed Systems  
+☁️ Cloud-Native Application Development  
+🤖 AI-Powered Application Integration  
+👨‍💻 Technical Leadership & Engineering Mentoring  
 
-I have worked on solutions across:
+I have delivered solutions across:
 
 - Enterprise ERP Systems
 - HR Platforms
 - Healthcare Applications
-- Web3 Applications
+- Web3 Platforms
 - AI-Driven Business Solutions
-
 
 Currently exploring:
 
@@ -59,68 +58,46 @@ Currently exploring:
 
 # 🛠️ Technology Stack
 
-## Backend Development
+### Backend
 
-```
-Node.js
-NestJS
-Express.js
-TypeScript
-JavaScript
-PHP
-Laravel
-REST APIs
-Microservices Architecture
-Socket.IO
-```
+<p>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white"/>
+</p>
 
-## Frontend Development
 
-```
-React.js
-Next.js
-Redux
-Material UI
-Tailwind CSS
-React Bootstrap
-```
+### Frontend
 
-## Databases & Messaging
+<p>
+<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react"/>
+<img src="https://img.shields.io/badge/Next.js-black?style=flat&logo=next.js"/>
+<img src="https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux"/>
+<img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat&logo=tailwindcss"/>
+</p>
 
-```
-PostgreSQL
-MySQL
-MongoDB
-Redis
-RabbitMQ
-Apache Kafka
-BullMQ
-```
 
-## Cloud & DevOps
+### Database & Messaging
 
-```
-AWS
-Microsoft Azure
-Google Cloud Platform
+<p>
+<img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis"/>
+<img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq"/>
+<img src="https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka"/>
+</p>
 
-Docker
-Rancher
-GitHub Actions
-GitLab CI/CD
-Bitbucket
-```
 
-## AI & Emerging Technologies
+### Cloud, DevOps & AI
 
-```
-OpenAI API Integration
-AI Assistants
-RAG Applications
-Embeddings
-LLM Integrations
-AI Automation Workflows
-```
+<p>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws"/>
+<img src="https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker"/>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai"/>
+</p>
 
 
 ---
@@ -128,34 +105,34 @@ AI Automation Workflows
 # 🚀 Featured Projects
 
 
-## 🤖 Mai HRMS — AI-Powered Human Resource Management System
+## 🤖 Mai HRMS — AI-Powered Human Resource Platform
 
-AI-enabled HR platform designed to improve employee experience through intelligent automation.
+AI-enabled HR platform with intelligent automation capabilities.
 
-### Key Contributions:
+**Highlights**
 
 - Designed backend architecture using NestJS
-- Integrated OpenAI APIs for AI assistant capabilities
-- Built APIs connecting business data with AI workflows
-- Developed scalable enterprise backend services
+- Integrated OpenAI APIs for AI assistant functionality
+- Built scalable APIs and business workflows
+- Connected AI services with enterprise data
 
 **Tech Stack**
 
-`NestJS` `TypeScript` `PostgreSQL` `OpenAI API` `REST APIs`
+`NestJS` `TypeScript` `PostgreSQL` `OpenAI API`
 
 
 ---
 
-## 🌐 Homnifi — Web3 & AI Ecosystem Platform
+## 🌐 Homnifi — Web3 & AI Ecosystem
 
-Large-scale ecosystem combining Web3 technologies with AI-powered services.
+Large-scale ecosystem combining Web3 technologies with AI-driven services.
 
-### Key Contributions:
+**Highlights**
 
 - Designed scalable backend services
 - Developed microservice-based architecture
-- Built reward processing engines
-- Improved API scalability and database performance
+- Built reward processing systems
+- Improved application scalability
 
 **Tech Stack**
 
@@ -166,11 +143,11 @@ Large-scale ecosystem combining Web3 technologies with AI-powered services.
 
 ## 🏢 Enterprise Business Applications
 
-Developed enterprise applications across ERP, HR, healthcare, and business automation domains.
+Developed enterprise solutions across ERP, HR, healthcare, and automation domains.
 
-### Responsibilities:
+**Responsibilities**
 
-- Backend architecture design
+- Backend architecture
 - API development
 - Database optimization
 - Cloud deployment
@@ -183,32 +160,20 @@ Developed enterprise applications across ERP, HR, healthcare, and business autom
 
 ---
 
-## 💬 Real-Time Communication Platform
-
-Built real-time communication features supporting instant messaging and live updates.
-
-**Tech Stack**
-
-`Node.js` `Socket.IO` `Redis` `MongoDB`
-
-
----
-
 # 📊 GitHub Analytics
-
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=chakuma8998&show_icons=true&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=chakuma8998&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img src="https://streak-stats.demolab.com/?user=chakuma8998&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=chakuma8998&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chakuma8998&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chakuma8998&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
@@ -226,34 +191,26 @@ Built real-time communication features supporting instant messaging and live upd
 
 ---
 
-# 💬 Ask Me About
+# 💬 Let's Connect
 
-- Node.js & NestJS Architecture
-- Backend System Design
-- Microservices
-- REST API Development
-- React Full Stack Development
-- Cloud Solutions
-- AI Integration
+I enjoy discussing:
 
-
----
-
-# 🌐 Connect With Me
+- Backend Architecture
+- Distributed Systems
+- Cloud Engineering
+- AI-Powered Applications
+- Software Engineering Best Practices
 
 
-🌍 Portfolio
-
+🌐 Portfolio  
 https://chakuma8998.github.io/
 
 
-💼 LinkedIn
-
+💼 LinkedIn  
 YOUR_LINKEDIN_PROFILE
 
 
-📧 Email
-
+📧 Email  
 YOUR_EMAIL
 
 
@@ -265,9 +222,6 @@ YOUR_EMAIL
 
 </p>
 
-
 <p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=chakuma8998&style=flat&color=blue">
-
+<img src="https://komarev.com/ghpvc/?username=chakuma8998&style=flat&color=blue"/>
 </p>
