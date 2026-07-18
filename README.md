@@ -1,12 +1,44 @@
-# 💫 About Me:
-# 👋 Basic Information<br><br>## Chathuranga Kumarasinghe<br><br>**Senior Software Engineer | Full Stack Developer | Technical Lead**<br><br>Senior Software Engineer with **11+ years of experience** building scalable web applications, distributed systems, and enterprise solutions. Experienced in **backend architecture, microservices, cloud platforms, AI integrations, and full-stack development**.<br><br>Currently exploring and building solutions around **AI-powered applications, RAG systems, LLM integrations, and modern cloud-native architectures**.<br><br>📍 Location: United Arab Emirates<br><br>---<br><br># 🛠️ Tech Stack<br><br>## Backend<br><br>* Node.js<br>* NestJS<br>* Express.js<br>* TypeScript<br>* JavaScript<br>* PHP (Laravel)<br>* REST APIs<br>* Microservices Architecture<br>* Socket.IO<br><br>## Frontend<br><br>* React.js<br>* Next.js<br>* Redux<br>* Material UI<br>* Tailwind CSS<br>* React Bootstrap<br><br>## Databases & Messaging<br><br>* PostgreSQL<br>* MySQL<br>* MongoDB<br>* Redis<br>* RabbitMQ<br>* Apache Kafka<br>* BullMQ<br><br>## Cloud & DevOps<br><br>* Microsoft Azure<br>* AWS<br>* Google Cloud Platform<br>* Docker<br>* Rancher<br>* GitLab CI/CD<br>* GitHub Actions<br>* Bitbucket<br><br>## AI & Emerging Technologies<br><br>* OpenAI API Integration<br>* AI Assistants<br>* RAG (Retrieval-Augmented Generation)<br>* Embeddings<br>* LLM-based Applications<br><br>---<br><br># 🚀 Featured Projects<br><br>## 🤖 Mai HRMS – AI-Powered Human Resource Management System<br><br>**Description:**<br>AI-powered HR platform with an integrated intelligent assistant for employee queries and HR automation. Built backend services using NestJS and integrated OpenAI APIs for conversational AI capabilities.<br><br>**Technologies:**<br>NestJS • TypeScript • PostgreSQL • OpenAI API • REST APIs<br><br>🔗 GitHub: Add Link<br><br>---<br><br>## 🌐 Homnifi – Web3 & AI Ecosystem Platform<br><br>**Description:**<br>Large-scale Web3 platform with AI-driven features, reward engines, and scalable backend services. Designed backend architecture using NestJS microservices.<br><br>**Technologies:**<br>NestJS • MongoDB • PostgreSQL • Redis • Microservices • Docker<br><br>🔗 GitHub: Add Link<br><br>---<br><br>## 🏢 Enterprise ERP Solutions<br><br>**Description:**<br>Developed enterprise applications covering ERP, HR, healthcare, and business automation workflows with scalable backend systems and modern frontend interfaces.<br><br>**Technologies:**<br>Node.js • React.js • Laravel • MySQL • PostgreSQL<br><br>🔗 GitHub: Add Link<br><br>---<br><br>## 💬 Real-Time Communication Platform<br><br>**Description:**<br>Built real-time communication features using WebSocket technologies for instant messaging and live updates.<br><br>**Technologies:**<br>Node.js • Socket.IO • Redis • MongoDB<br><br>🔗 GitHub: Add Link<br><br>---<br><br># 📊 GitHub Stats<br><br>Add:<br><br>✅ GitHub Stats<br>✅ Streak Stats<br>✅ Most Used Languages<br>✅ Contribution Graph<br><br>---<br><br># 🌐 Social Links<br><br>🔗 LinkedIn: Add LinkedIn URL<br><br>🌐 Portfolio:<br>https://chakuma8998.github.io/<br><br>📧 Email: Add Email<br><br>---<br><br># 📫 Contact<br><br>Feel free to connect with me for software engineering, backend architecture, cloud solutions, and AI-powered application discussions.<br><br>📧 Email: [your-email@example.com](mailto:your-email@example.com)<br><br>🔗 LinkedIn: linkedin.com/in/your-profile<br><br>🌐 Portfolio: https://chakuma8998.github.io/<br><br>---<br><br># 🎯 Fun Section<br><br>🌱 Currently Learning:<br><br>* Generative AI Applications<br>* RAG Systems & LLM Integrations<br>* Cloud-Native Architecture<br><br>💬 Ask Me About:<br><br>* Node.js & NestJS<br>* Backend Architecture<br>* Microservices<br>* REST API Design<br>* React & Full Stack Development<br>* AI Integration<br><br>⚡ Fun Fact:<br>I enjoy transforming complex business requirements into scalable software solutions and mentoring developers to build better systems.<br>
+# 👋 Hi, I'm Chathuranga Kumarasinghe
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=chakuma8998&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=chakuma8998&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=chakuma8998&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<h3 align="center">
+Senior Software Engineer | Full Stack Developer | Technical Lead
+</h3>
+
+<p align="center">
+Building scalable backend systems, cloud-native applications, and AI-powered solutions.
+</p>
+
+<p align="center">
+  <a href="https://chakuma8998.github.io">Portfolio</a> •
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN">LinkedIn</a>
+</p>
+
 
 ---
-[![](https://komarev.com/ghpvc/?username=chakuma8998&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 About Me
+
+I am a **Senior Software Engineer / Technical Lead** with **11+ years of experience** designing and developing scalable enterprise applications.
+
+My expertise includes:
+
+- Backend architecture & distributed systems
+- Microservices design
+- Full-stack application development
+- Cloud-native solutions
+- AI-powered application integrations
+- Technical leadership and mentoring engineering teams
+
+Currently focused on building solutions using **Node.js, NestJS, React, Cloud technologies, and Generative AI concepts such as RAG and LLM integrations.**
+
+---
+
+## 🧑‍💻 What I Do
+
+```text
+🏗️ Design scalable backend architectures
+⚙️ Build high-performance APIs and microservices
+🤖 Integrate AI capabilities into business applications
+☁️ Develop cloud-ready applications
+👨‍💻 Lead and mentor engineering teams
+🚀 Improve software quality through automation and best practices
