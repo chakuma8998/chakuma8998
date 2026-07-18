@@ -26,7 +26,7 @@ Building scalable backend systems, cloud-native applications, and AI-powered sol
 
 # 💫 About Me
 
-I am a **Senior Software Engineer / Technical Lead** with **11+ years of experience** building scalable software solutions, enterprise applications, and distributed systems.
+I am a **Senior Software Engineer and Technical Lead** with **12+ years of experience** architecting and delivering scalable software solutions, enterprise applications, and distributed systems.
 
 I specialize in:
 
