@@ -13,11 +13,11 @@ Building scalable backend systems, cloud-native applications, and AI-powered sol
 </p>
 
 <p align="center">
-  <a href="https://c-kumarasinghe.github.io/" target="_blank">
+  <a href="https://c-kumarasinghe.github.io/" target="_blank" rel="noopener noreferrer">
     🌐 Visit My Portfolio
   </a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/chathurangak/" target="_blank">
+  <a href="https://www.linkedin.com/in/chathurangak/" target="_blank" rel="noopener noreferrer">
     💼 Connect on LinkedIn
   </a>
 </p>
