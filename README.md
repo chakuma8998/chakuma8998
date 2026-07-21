@@ -163,20 +163,20 @@ Developed enterprise solutions across ERP, HR, healthcare, and automation domain
 # 📊 GitHub Analytics
 
 <p align="center">
-<img src="https://github-readme-stats-fast.vercel.app/api?username=chakuma8998&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="180"/>
-<img src="https://streak-stats.demolab.com/?user=chakuma8998&theme=tokyonight&hide_border=true" height="180"/>
+<img src="https://github-readme-stats-fast.vercel.app/api?username=c-kumarasinghe&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="180"/>
+<img src="https://streak-stats.demolab.com/?user=c-kumarasinghe&theme=tokyonight&hide_border=true" height="180"/>
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=chakuma8998&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180"/>
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=c-kumarasinghe&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180"/>
 </p>
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=chakuma8998&theme=tokyo-night&hide_border=true" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=c-kumarasinghe&theme=tokyo-night&hide_border=true" />
 </p>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=chakuma8998&style=flat&color=blue" />
+<img src="https://komarev.com/ghpvc/?username=c-kumarasinghe&style=flat&color=blue" />
 </p>
 
 
@@ -205,7 +205,7 @@ I enjoy discussing:
 
 
 🌐 Portfolio  
-https://chakuma8998.github.io/
+https://c-kumarasinghe.github.io/
 
 
 💼 LinkedIn  
@@ -225,5 +225,5 @@ YOUR_EMAIL
 </p>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=chakuma8998&style=flat&color=blue"/>
+<img src="https://komarev.com/ghpvc/?username=c-kumarasinghe&style=flat&color=blue"/>
 </p>
