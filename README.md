@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Chathuranga Kumarasinghe
+# Hello, I'm Chathuranga Kumarasinghe
 
 <h3 align="center">
 Senior Software Engineer | Technical Lead | Full Stack Developer.
