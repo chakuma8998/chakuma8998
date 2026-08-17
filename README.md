@@ -13,7 +13,7 @@ Building scalable backend systems, cloud-native applications, and AI-powered sol
 </p>
 
 <p align="center">
-  <a href="https://c-kumarasinghe.github.io/" target="_blank" rel="noopener noreferrer">
+  <a href="https://chathurangak.vercel.app/" target="_blank" rel="noopener noreferrer">
     🌐 Visit My Portfolio
   </a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
